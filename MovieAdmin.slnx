@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Movies.API/Movies.API.csproj" Id="fb22cf85-34c9-4db5-a3f6-400484e8f372" />
+    <Project Path="src/Movies.Application/Movies.Application.csproj" Id="3f6a7a3a-10da-4208-ba95-7a408839f643" />
+    <Project Path="src/Movies.Domain/Movies.Domain.csproj" Id="ce17b8c9-eade-476f-b361-b50d2a833851" />
+    <Project Path="src/Movies.Infrastructure/Movies.Infrastructure.csproj" Id="dfd649bc-41bd-40b7-a7e7-76c4a537e8d6" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>

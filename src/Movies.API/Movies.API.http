@@ -1,0 +1,11 @@
+@Movies.API_HostAddress = http://localhost:5051
+
+GET {{Movies.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Movies.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
